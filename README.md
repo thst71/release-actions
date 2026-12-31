@@ -1,7 +1,7 @@
 # release-actions
 
 GitHub Actions for releasing from a signed tag, as the `release` skill of
-[agent-skills](https://github.com/the-finest-info/agent-skills) describes it: sign a tag locally, push
+[agent-skills](https://github.com/thst71/agent-skills) describes it: sign a tag locally, push
 it, and the pipeline does the rest. No click on github.com.
 
 | Action | Does |
@@ -33,7 +33,7 @@ Only the public key is needed. The environment admits release tags only, so no o
 Reference the actions by full commit SHA with the version as a comment:
 
 ```yaml
-- uses: the-finest-info/release-actions/verify-release-tag@<sha> # v0.1.0
+- uses: thst71/release-actions/verify-release-tag@<sha> # v0.1.0
 ```
 
 ## Development

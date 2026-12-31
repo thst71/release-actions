@@ -20,7 +20,7 @@ jobs:
           cache: false
       - name: Install spec-validator and actionlint
         run: |
-          go install "github.com/the-finest-info/spec-validator/cmd/spec-validator@v$(awk '$1 == "version" { print $2 }' .agents/spec-validator.lock)"
+          go install "github.com/thst71/spec-validator/cmd/spec-validator@v$(awk '$1 == "version" { print $2 }' .agents/spec-validator.lock)"
           go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
       - uses: arduino/setup-task@v3
         with:
