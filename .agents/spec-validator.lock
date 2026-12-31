@@ -1,8 +1,8 @@
 # spec-validator pin, written by: .agents/skills/spec-system/bin/validate-specs --update
-version 0.3.1
-912cf8338758aa332cb7533c0469570a01903a4bf7cd9f91e5f496e84811ce1f  spec-validator_0.3.1_darwin_amd64.tar.gz
-28e40d574b9be5605a5377575e753319fc2c677ccc5b885978bec4167981397d  spec-validator_0.3.1_darwin_arm64.tar.gz
-a996efc8b57ebed7a0153e1dddded18c87df260d0964ac96b5cad1d1866ab89e  spec-validator_0.3.1_linux_amd64.tar.gz
-b5bf5a192c172e751d19e0785098f5a5932b0068efc31813491620f81e58174b  spec-validator_0.3.1_linux_arm64.tar.gz
-1869c8c93399e6b9d9bbee0b2049653d348850bc79b57c35d7d81d0e94664ba8  spec-validator_0.3.1_windows_amd64.zip
-8981641d6c6c7c93442eed1685b8bd58ba0ea86a0a5334eeecaa737606fc74b4  spec-validator_0.3.1_windows_arm64.zip
+version 0.4.0
+22dc6065632d235a0d75dd6130b67543f9566473d529509057d60afcdd83d95c  spec-validator_0.4.0_darwin_amd64.tar.gz
+14faea57654ee5a434581e893ad8ef44d6fd90d02db8546b343e1dfaaa9f7ee8  spec-validator_0.4.0_darwin_arm64.tar.gz
+8318f6f0f0b6215955eadebaaf1af70017bff27083fc8aff688ccccf1f9ae9f5  spec-validator_0.4.0_linux_amd64.tar.gz
+ac610b2c01ccae26d84c0fa0bf05af1308c7c24f74aacdd7ef1aac1defefb89c  spec-validator_0.4.0_linux_arm64.tar.gz
+cb3dd775101dc4ffe2f0f321661f8a43de160f8fb08ea84dedd3a9fcc677e653  spec-validator_0.4.0_windows_amd64.zip
+549e10950b3049813e7760a5cb16d1a7afbc3e17e253a28d1fa692d31beb1ae9  spec-validator_0.4.0_windows_arm64.zip
